@@ -16,7 +16,7 @@
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.14.0",
+    "@anthropic-ai/sdk": "^1.16.0",
     "@try-pulse/agent-sdk": "^0.1.1 || ^0.2.0"
   }
 }
