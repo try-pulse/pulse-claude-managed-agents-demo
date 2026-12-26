@@ -12,11 +12,11 @@
     "test": "bun test"
   },
   "devDependencies": {
-    "@types/bun": "1.4.5",
-    "typescript": "^7.0.2"
+    "@types/bun": "1.5.0",
+    "typescript": "^7.1.2"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.14.0",
+    "@anthropic-ai/sdk": "^1.25.0",
     "@try-pulse/agent-sdk": "^0.1.1 || ^0.2.0"
   }
 }
